@@ -1,0 +1,12 @@
+level 1 thread 0x7ffff7fe4840 affinity 0,14
+level 1 thread 0x7ffff60cb700 affinity 1,15
+level 1 thread 0x7ffff58ca700 affinity 2,16
+level 1 thread 0x7ffff50c9700 affinity 3,17
+Image: 1024 x 1024
+patch radius r = 2
+search radius R = 7
+h = 20
+a = 1.5
+mode = omp
+threads = 4
+NLM_TIME = 6.05521 seconds

@@ -1,0 +1,22 @@
+level 1 thread 0x7ffff7fe4840 affinity 0,14
+level 1 thread 0x7ffff60cb700 affinity 1,15
+level 1 thread 0x7ffff58ca700 affinity 2,16
+level 1 thread 0x7ffff50c9700 affinity 3,17
+level 1 thread 0x7ffff48c8700 affinity 4,18
+level 1 thread 0x7ffff40c7700 affinity 5,19
+level 1 thread 0x7ffff38c6700 affinity 6,20
+level 1 thread 0x7ffff30c5700 affinity 7,21
+level 1 thread 0x7ffff28c4700 affinity 8,22
+level 1 thread 0x7ffff20c3700 affinity 9,23
+level 1 thread 0x7ffff18c2700 affinity 10,24
+level 1 thread 0x7ffff10c1700 affinity 11,25
+level 1 thread 0x7ffff08c0700 affinity 12,26
+level 1 thread 0x7ffff00bf700 affinity 13,27
+Image: 1024 x 1024
+patch radius r = 2
+search radius R = 7
+h = 20
+a = 1.5
+mode = omp
+threads = 14
+NLM_TIME = 1.84005 seconds

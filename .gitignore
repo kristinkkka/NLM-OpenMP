@@ -1,0 +1,20 @@
+# Compiled executables and transient outputs
+/nlm
+/nlm.exe
+/*.o
+/output*.pgm
+/pilot_*.pgm
+/chosen*.pgm
+# New benchmark runs; preserve original experimental artifacts
+/results-*.csv
+!/results-1875697.csv
+/runs-*/
+!/runs-1875697/
+!/runs-1875697/**
+/scaling-*.txt
+/pilot-*.txt
+# Local IDE configuration, credentials
+/.vscode/
+/.env
+*.ppk
+*.pem

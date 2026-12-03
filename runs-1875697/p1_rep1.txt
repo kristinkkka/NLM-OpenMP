@@ -1,0 +1,8 @@
+Image: 1024 x 1024
+patch radius r = 2
+search radius R = 7
+h = 20
+a = 1.5
+mode = omp
+threads = 1
+NLM_TIME = 22.2523 seconds
